@@ -9,6 +9,8 @@ Puisque nous tenons à assurer un endroit de discussion sécuritaire et sans jug
 
 N'hésitez pas à contacter les administratrices s'il y a un problème. 
 
+Nous vous encourageons à découvrire les différentes chaînes (channel slack ) : [https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels](https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels)
+
 
 
 ### Welcome to Women in Tech Montréal slack group
@@ -21,3 +23,5 @@ The men who register are contacted by private message and explained to them. Gen
 Since we want to ensure a safe and non-judgmental discussion area, we have a code of conduct for the group: [Code of Conduct](https://github.com/ldev6/Women-in-tech-Montreal/wiki/Code-of-Conduct)
 
 Do not hesitate to contact the administrators if there is a problem.
+
+We encourage you to navigate and joins different slack channel: [https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels](https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels)
