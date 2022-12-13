@@ -9,7 +9,7 @@ Puisque nous tenons à assurer un endroit de discussion sécuritaire et sans jug
 
 N'hésitez pas à contacter les administratrices s'il y a un problème. 
 
-Nous vous encourageons à découvrire les différentes chaînes (channel slack ) : [https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels](https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels)
+Nous vous encourageons à découvrir les différentes chaînes (channel slack ) : [https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels](https://github.com/ldev6/Women-in-tech-Montreal/wiki/Channels)
 
 
 
